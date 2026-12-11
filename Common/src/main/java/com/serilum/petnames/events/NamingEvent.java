@@ -1,7 +1,7 @@
 package com.serilum.petnames.events;
 
-import com.natamus.collective.functions.EntityFunctions;
-import com.natamus.collective.functions.StringFunctions;
+import com.serilum.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.StringFunctions;
 import com.serilum.petnames.config.ConfigHandler;
 import com.serilum.petnames.util.Util;
 import net.minecraft.server.level.ServerLevel;

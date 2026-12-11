@@ -1,7 +1,7 @@
 package com.serilum.petnames;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.petnames.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.petnames.neoforge.events.NeoForgeNamingEvent;
 import com.serilum.petnames.util.Reference;

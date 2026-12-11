@@ -1,6 +1,6 @@
 package com.serilum.petnames;
 
-import com.natamus.collective.config.GenerateJSONFiles;
+import com.serilum.collective.config.GenerateJSONFiles;
 import com.serilum.petnames.config.ConfigHandler;
 import com.serilum.petnames.util.Reference;
 

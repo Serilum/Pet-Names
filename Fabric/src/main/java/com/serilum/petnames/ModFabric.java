@@ -1,8 +1,8 @@
 package com.serilum.petnames;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectiveAnimalEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectiveAnimalEvents;
 import com.serilum.petnames.events.NamingEvent;
 import com.serilum.petnames.util.Reference;
 import net.fabricmc.api.ModInitializer;

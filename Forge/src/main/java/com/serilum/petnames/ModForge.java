@@ -1,7 +1,7 @@
 package com.serilum.petnames;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.petnames.forge.config.IntegrateForgeConfig;
 import com.serilum.petnames.forge.events.ForgeNamingEvent;
 import com.serilum.petnames.util.Reference;
